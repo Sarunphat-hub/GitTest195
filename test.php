@@ -1,0 +1,1 @@
+echo "<?php echo 'Hello Git'; ?>" > test.php
